@@ -1,0 +1,122 @@
+body {
+  font-family: 'Sofia', sans-serif;
+  background-color: #5c7960;
+  margin: 40px;
+  color: #043428;
+  text-align: center;
+}
+
+header h1 {
+  background-color: #d9f8fd;
+  padding: 15px;
+  border-radius: 50px;
+  max-width: 300px;
+  margin: 0 auto 30px;
+  position: relative;   
+  top: 0;        
+}
+
+
+.info-box {
+  background-color: #d8efe0;
+  padding: 25px;
+  border-radius: 40px;
+  max-width: 900px;
+  margin: 0 auto 40px;
+  position: relative; 
+}
+
+.float-img {
+  float: left;
+  width: 40%;
+  border-radius: 20px;
+  margin-right: 20px;
+  vertical-align: top;
+  position: relative;
+  left: -10px; 
+}
+
+.clear {
+  clear: both;
+}
+
+main section ul li,
+main section ol li {
+  background-color: #b5d9c0;
+  margin: 6px auto;
+  padding: 8px;
+  border-radius: 20px;
+  max-width: 350px;
+  vertical-align: top;
+}
+
+.Omanokits {
+  display: flex;           
+  justify-content: center;
+  gap: 30px;
+  background: #e8f5ec;
+  padding: 40px;
+  border-radius: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.Omanokits .card {
+  background-color: #d5efe0;
+  padding: 20px;
+  border-radius: 25px;
+  width: 40%;
+}
+/* DODANO — stilovi za novi sadržaj */
+.video-box {
+  background-color: #d8efe0;
+  padding: 20px;
+  border-radius: 30px;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.video-thumb {
+  width: 100%;
+  max-width: 600px; /* smanjeno sa 900px na 600px */
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.video-thumb:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVNO za mobilne uređaje */
+@media (max-width: 700px) {
+  .video-thumb {
+    max-width: 90%;  /* prilagodba malim ekranima */
+    height: auto;
+  }
+}
+
+}
+@media (max-width: 700px) {
+
+  .float-img {
+    float: none;
+    width: 90%;
+    margin: 0 auto 20px;
+    display: block;
+    left: 0;
+  }
+
+  .Omanokits {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .Omanokits .card {
+    width: 100%;
+  }
+
+  .video-box iframe {
+    height: 220px;
+  }
